@@ -72,7 +72,7 @@ La información fue importada mediante los scripts SQL proporcionados por el doc
 
 1. Abrir el proyecto en Android Studio.
 2. Sincronizar las dependencias de Gradle.
-3. Configurar la URL y la clave pública de Supabase en el archivo `local.properties`.
+3. Configurar la URL y la clave de Supabase en el archivo `local.properties`.
 4. Ejecutar la aplicación en un emulador o dispositivo Android.
 
 Por seguridad, el archivo `local.properties` no debe subirse al repositorio.
