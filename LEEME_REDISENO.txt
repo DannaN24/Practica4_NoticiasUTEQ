@@ -1,0 +1,3 @@
+UTEQ Informativa – rediseño
+
+Abre esta carpeta en Android Studio o copia app/src/main/res y los dos archivos Kotlin modificados a tu proyecto existente. Se conserva local.properties tal como venía en tu ZIP; no lo publiques en GitHub. Se excluyeron cachés y compilaciones generadas. Sincroniza Gradle y ejecuta. Los diseños se encuentran en res/layout y tienen ejemplos para Design. No se modificaron consultas, dependencias ni Supabase. Validación XML realizada; compilación Android no ejecutada en este entorno.

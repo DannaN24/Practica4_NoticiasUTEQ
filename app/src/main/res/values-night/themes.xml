@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DirectorioAlumnosUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#27683B</item>
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+</resources>
