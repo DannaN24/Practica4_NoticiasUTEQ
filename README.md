@@ -1,13 +1,82 @@
-# UTEQ Informativa — Danna
 
-Proyecto adaptado de PracticaTresSuperBaseDanna. Conserva Gradle 9.6.0, AGP 9.5.2, Kotlin serialization, SDK 37 y Supabase 3.6.0 del original. Se añadió Glide y se retiró el login y directorio de alumnos.
+# Práctica 4 - Noticias UTEQ
 
-1. Extraer ZIP y abrir la carpeta UTEQInformativa_Danna (contiene settings.gradle.kts).
-2. Usar el mismo Gradle JDK que en la práctica anterior. Sincronizar Gradle.
-3. En app > res > layout abrir activity_noticias.xml, activity_videos.xml y activity_revistas.xml. Seleccionar Design o Split. Cada XML tiene tools:listitem y los items tienen textos e imágenes de ejemplo (solo vista previa). Si el renderizador API 37 falla, elegir API 35 o 34 en la barra de diseño si está instalada; esto no cambia compileSdk.
-4. Crear un proyecto nuevo en Supabase y ejecutar supabase/01_crear_tablas.sql en SQL Editor. Contiene 7 registros de referencia; faltan 23 para tener 10 por sección. Verificar enlaces y completar datos reales.
-5. En Storage crear bucket público portadas, subir los JPG de supabase/portadas y ejecutar 02_portadas.sql reemplazando TU-PROYECTO por el identificador real. Las imágenes locales son respaldo.
-6. En local.properties (raíz) conservar sdk.dir si existe y añadir SUPABASE_URL y SUPABASE_KEY con los datos del nuevo proyecto (clave publishable o anon, nunca service_role). Ver local.properties.ejemplo.
-7. Sincronizar y ejecutar app. Los botones cambian entre tres diseños y consultan hasta 10 registros ordenados. Pulsar Actualizar para repetir consulta.
+## Descripción
 
-No se requiere login. RLS permite solo lectura pública. No subir local.properties a GitHub. Las imágenes de referencia no constituyen capturas de ejecución. No se ha compilado en este entorno.
+En esta práctica se desarrolló una aplicación móvil para consultar las noticias, videos y revistas de la Universidad Técnica Estatal de Quevedo (UTEQ).
+
+La aplicación fue desarrollada en Android Studio utilizando Kotlin y XML, con una conexión a Supabase que permite obtener la información almacenada en la base de datos. Además, se implementó un diseño sencillo y organizado, utilizando los colores institucionales, iconos y tarjetas personalizadas para mejorar la presentación de la información.
+
+## Objetivo
+
+Desarrollar una aplicación Android conectada a Supabase que permita consultar y visualizar información institucional mediante listados personalizados, aplicando los conocimientos adquiridos durante las clases.
+
+## Capturas de pantalla
+
+<div align="center">
+  <table>
+    <tr>
+      <th>Noticias</th>
+      <th>Videos</th>
+      <th>Revistas</th>
+    </tr>
+    <tr>
+      <td><img src="capturas/noticias.png" width="250"/></td>
+      <td><img src="capturas/videos.png" width="250"/></td>
+      <td><img src="capturas/revistas.png" width="250"/></td>
+    </tr>
+  </table>
+</div>
+
+## Funcionalidades
+
+- Visualización de las últimas 10 noticias institucionales.
+- Visualización de los últimos 10 videos publicados.
+- Consulta de las últimas 10 revistas mensuales.
+- Carga de imágenes desde Internet mediante Glide.
+- Ordenamiento de las publicaciones por fecha descendente.
+- Apertura de noticias, videos y revistas mediante enlaces externos.
+- Actualización de la información desde Supabase.
+- Navegación entre las tres interfaces.
+- Diseño personalizado con iconos, tarjetas y colores institucionales.
+
+## Tecnologías utilizadas
+
+| Tecnología | Descripción |
+|---|---|
+| Android Studio | Entorno de desarrollo |
+| Kotlin | Lenguaje de programación |
+| XML | Diseño de interfaces |
+| Supabase | Conexión y almacenamiento de datos |
+| PostgreSQL | Base de datos |
+| Glide | Carga de imágenes |
+| ListView | Visualización de listados |
+| BaseAdapter | Adaptadores personalizados |
+| Intent | Apertura de enlaces externos |
+| Gradle | Gestión de dependencias |
+
+## Base de datos
+
+Para esta práctica se utilizaron tres tablas en Supabase:
+
+| Tabla | Cantidad de registros |
+|---|---:|
+| noticias | 37 |
+| videos_youtube | 100 |
+| revistas | 70 |
+| **Total** | **207** |
+
+La información fue importada mediante los scripts SQL proporcionados por el docente. La aplicación realiza las consultas correspondientes para mostrar únicamente los 10 registros más recientes de cada sección.
+
+## Ejecución del proyecto
+
+1. Abrir el proyecto en Android Studio.
+2. Sincronizar las dependencias de Gradle.
+3. Configurar la URL y la clave pública de Supabase en el archivo `local.properties`.
+4. Ejecutar la aplicación en un emulador o dispositivo Android.
+
+Por seguridad, el archivo `local.properties` no debe subirse al repositorio.
+
+## Resultados
+
+Se logró establecer la conexión entre Android Studio y Supabase, permitiendo visualizar correctamente las noticias, videos y revistas institucionales. También se personalizaron las interfaces para presentar la información de una manera más atractiva, organizada y fácil de utilizar.
