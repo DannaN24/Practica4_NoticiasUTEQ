@@ -5,7 +5,7 @@
 
 En esta práctica se desarrolló una aplicación móvil para consultar las noticias, videos y revistas de la Universidad Técnica Estatal de Quevedo (UTEQ).
 
-La aplicación fue desarrollada en Android Studio utilizando Kotlin y XML, con una conexión a Supabase que permite obtener la información almacenada en la base de datos. Además, se implementó un diseño sencillo y organizado, utilizando los colores institucionales, iconos y tarjetas personalizadas para mejorar la presentación de la información.
+La aplicación fue desarrollada en Android Studio utilizando Kotlin, con una conexión a Supabase que permite obtener la información almacenada en la base de datos. Además, se implementó un diseño sencillo y organizado, utilizando los colores institucionales, iconos y tarjetas personalizadas para mejorar la presentación de la información.
 
 ## Objetivo
 
@@ -51,7 +51,6 @@ Desarrollar una aplicación Android conectada a Supabase que permita consultar y
 | PostgreSQL | Base de datos |
 | Glide | Carga de imágenes |
 | ListView | Visualización de listados |
-| BaseAdapter | Adaptadores personalizados |
 | Intent | Apertura de enlaces externos |
 | Gradle | Gestión de dependencias |
 
