@@ -21,9 +21,9 @@ Desarrollar una aplicación Android conectada a Supabase que permita consultar y
       <th>Revistas</th>
     </tr>
     <tr>
-      <td><img src="capturas/noticias.png" width="250"/></td>
-      <td><img src="capturas/videos.png" width="250"/></td>
-      <td><img src="capturas/revistas.png" width="250"/></td>
+      <td><img src="Img-Noticias.png" width="250"/></td>
+      <td><img src="Img-Videos.png" width="250"/></td>
+      <td><img src="Img-Revistas.png" width="250"/></td>
     </tr>
   </table>
 </div>
